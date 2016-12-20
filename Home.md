@@ -6,7 +6,7 @@
 
 ## Organizing test results
 
-**Targets-io** allows you to keep track of test results for all your performance test projects. You can add a [PRODUCT](https://github.com/dmoll1974/targets-io/wiki/1.-Product) for each application under test and a [DASHBOARD](https://github.com/dmoll1974/targets-io/wiki/2.-Dashboard) for each test type, for instance a stress test, endurance test etc. 
+**Targets-io** allows you to keep track of test results for all your performance test projects. You can add a [PRODUCT](https://github.com/dmoll1974/targets-io/wiki/1.-Product) for each application under test and a [DASHBOARD](https://github.com/dmoll1974/targets-io/wiki/2.-Dashboard) for each test type, for instance a stress test, endurance test etc. All test results are available in one online place, allowing easy browsing and sharing.
 
 ## Continuous performance validation
 
@@ -24,7 +24,7 @@ The requirements / benchmark thresholds can be set on any of the [metrics](https
 
 ## Reporting
 
-**Targets-io** can [automatically generate test reports](https://github.com/dmoll1974/targets-io/wiki/5.-Reporting) based on specified templates per product and test type (dashboard). The generated reports contain test run meta data, requirement results and annotated graphs an can be enriched with additional information using mark down. By setting the "product release" property of test runs, test results can be grouped and reported to your stakeholders per release. All reports can be exported to PDF for offline use.
+**Targets-io** can [automatically generate test reports](https://github.com/dmoll1974/targets-io/wiki/5.-Reporting) based on specified templates per product and test type (dashboard). The generated reports contain test run meta data, requirement results, annotated graphs and can be enriched with additional information using mark down. By setting the "product release" property of test runs, test results can be grouped and reported to your stakeholders per release. All reports can be exported to PDF for offline use.
 
 ## Templates
 
